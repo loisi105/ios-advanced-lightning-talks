@@ -1,7 +1,5 @@
 # SwiftData
 
-<!-- Replace everything in this file. Keep it short. -->
-
 **Team:** Vanessa Berger ([@VaneBerger](https://github.com/VaneBerger)), Sandra Sollberger ([@sssnadra](https://github.com/sssnadra))
 
 **Slides:** [slides.pdf](slides.pdf)
