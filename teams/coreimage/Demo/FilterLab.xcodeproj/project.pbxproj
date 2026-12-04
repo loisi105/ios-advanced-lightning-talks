@@ -1,0 +1,143 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		CB769B891FD140C3B746ADD7 = {
+			isa = PBXProject;
+			attributes = { LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; };
+			buildConfigurationList = CD6E86D002A4479193749F2F;
+			developmentRegion = en;
+			knownRegions = (en, Base);
+			mainGroup = 2A6459E5455C41189390B3A4;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5EDEEEB821E2413C9DB3926B;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (CC282390BC46453C915465BC);
+		};
+		2A6459E5455C41189390B3A4 = {
+			isa = PBXGroup;
+			children = (177F0C960B4B47D183CBDCAF, 5EDEEEB821E2413C9DB3926B);
+			sourceTree = "<group>";
+		};
+		177F0C960B4B47D183CBDCAF = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FilterLab;
+			sourceTree = "<group>";
+		};
+		5EDEEEB821E2413C9DB3926B = {
+			isa = PBXGroup;
+			children = (C6E02B7123EF4EC9A5C6C38B);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C6E02B7123EF4EC9A5C6C38B = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = FilterLab.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		CC282390BC46453C915465BC = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 58D41263F83B445BA1D5522C;
+			buildPhases = (4727FE733AC94CB996EB1FA8, FA7C67A90D334BBF8D44EE8A, FFA30E422E4349C3BC6E70AD);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (177F0C960B4B47D183CBDCAF);
+			name = FilterLab;
+			productName = FilterLab;
+			productReference = C6E02B7123EF4EC9A5C6C38B;
+			productType = "com.apple.product-type.application";
+		};
+		4727FE733AC94CB996EB1FA8 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FFA30E422E4349C3BC6E70AD = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA7C67A90D334BBF8D44EE8A = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD6E86D002A4479193749F2F = {
+			isa = XCConfigurationList;
+			buildConfigurations = (73A0159EA0FE4E06AF5F8070, 9BFC684BF5454CC6A650DE01);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		73A0159EA0FE4E06AF5F8070 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_VERSION = 5.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_TESTABILITY = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		9BFC684BF5454CC6A650DE01 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		58D41263F83B445BA1D5522C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (2001A15B68CF4CC3A4940FE5, 696002F36F0B45A999E614D7);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2001A15B68CF4CC3A4940FE5 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = edu.lightningtalks.coreimage.FilterLab;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+			};
+			name = Debug;
+		};
+		696002F36F0B45A999E614D7 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = edu.lightningtalks.coreimage.FilterLab;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				CODE_SIGN_STYLE = Automatic;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+			};
+			name = Release;
+		};
+	};
+	rootObject = CB769B891FD140C3B746ADD7;
+}
