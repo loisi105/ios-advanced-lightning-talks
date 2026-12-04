@@ -57,6 +57,8 @@ In the app and widget folders, `Resources/` holds the asset catalogs and `Suppor
 3. Press Run
 4. Go to the Home Screen and add the "Boss" widget
 
+In the app: **Attack**, **Skip ahead** (jump to the next phase) and **Reset** (start a new fight).
+
 **Needs:** Xcode 26 or newer, iOS 26 or newer
 
 ## What was hard?
@@ -64,6 +66,7 @@ In the app and widget folders, `Resources/` holds the asset catalogs and `Suppor
 - App and widget are separate processes. They only see the same data through an App Group.
 - The app has to call `WidgetCenter.shared.reloadAllTimelines()` after a change, or the widget keeps showing the old state.
 - Tinted and clear Home Screens flatten `Canvas` drawings into a silhouette. An `Image` with `.widgetAccentedRenderingMode(.desaturated)` keeps its detail.
+- Widget views are rendered ahead of time, so they have to evaluate the status at `entry.date`, not at the current time.
 - In the simulator, some fast repeated taps on "Attack" were lost while the widget was still updating.
 
 ## Learn more
