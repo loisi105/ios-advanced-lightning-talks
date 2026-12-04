@@ -356,7 +356,7 @@
 				CODE_SIGN_ENTITLEMENTS = BossWidgetDemo/Supporting/BossWidgetDemo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = UBQ8UHSHKQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Boss Demo";
@@ -387,7 +387,7 @@
 				CODE_SIGN_ENTITLEMENTS = BossWidgetDemo/Supporting/BossWidgetDemo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = UBQ8UHSHKQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Boss Demo";
@@ -418,7 +418,7 @@
 				CODE_SIGN_ENTITLEMENTS = BossWidgets/Supporting/BossWidgets.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = UBQ8UHSHKQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BossWidgets/Supporting/Info.plist;
@@ -448,7 +448,7 @@
 				CODE_SIGN_ENTITLEMENTS = BossWidgets/Supporting/BossWidgets.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = UBQ8UHSHKQ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BossWidgets/Supporting/Info.plist;
